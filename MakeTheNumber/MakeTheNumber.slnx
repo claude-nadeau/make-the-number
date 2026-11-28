@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="code/MakeTheNumber.vcxproj" Id="ad7b734b-e7bf-459f-b763-8ce91ecc0de7" />
+</Solution>
